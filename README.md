@@ -51,7 +51,7 @@
 ## 📁 Project Structure
 
 ```
-Frontend_bdx/
+hackathon-bdx-safety-assistant/
 ├── src/
 │   ├── pages/
 │   │   ├── Hero.jsx           # Start page
@@ -71,8 +71,8 @@ Frontend_bdx/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/Frontend_bdx.git
-cd Frontend_bdx
+git clone https://github.com/KausarShangareeva/hackathon-bdx-safety-assistant.git
+cd hackathon-bdx-safety-assistant
 ```
 
 **2. Install dependencies**
